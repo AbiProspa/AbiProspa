@@ -1,50 +1,78 @@
-[![MasterHead](https://your-valid-image-url.com/banner.gif)](https://your-portfolio-link.com)
-
-<h1 align="center">Hi 👋, I'm ABi Prospa</h1>
-
-<h3 align="center">I'm a Full-Stack Developer with expertise in JavaScript, TypeScript, and frameworks like React, Next.js, React Native, and Node.js. I also design sleek UI/UX experiences with Figma and craft stunning visuals</h3>
-<img align="right" alt="Coding" width="400" src="https://static.tildacdn.biz/tild3930-6134-4666-b963-386462303334/programmer_1.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abiprospa&label=Profile%20views&color=0e75b6&style=flat" alt="abiprospa" /> </p>
-
-<p align="left"> <a href="https://twitter.com/abi_prospa" target="blank"><img src="https://img.shields.io/twitter/follow/abi_prospa?logo=twitter&style=for-the-badge" alt="abi_prospa" /></a> </p>
-
-- 🔭 I’m currently working on **CRM App**
-
-- 🌱 I’m currently learning **Smart contract integration**
-
-- 👯 I’m looking to collaborate on **Core Web3 App**
-
-- 👨‍💻 All of my projects are available at [https://prosper-portfolio.onrender.com/](https://prosper-portfolio.onrender.com/)
-
-- 📝 I regularly write articles on [https://www.linkedin.com/in/abiodun-prosper-aa1428261/](https://www.linkedin.com/in/abiodun-prosper-aa1428261/)
-
-- 💬 Ask me about **React, Vue, GSAP, Tailwind, Vite, Web3 integrations**
-
-- 📫 How to reach me **https://t.me/Abi_Prospa**
-
-- 📄 Know about my experiences [https://prosper-portfolio.onrender.com/](https://prosper-portfolio.onrender.com/)
-
-- ⚡ Fun fact **I think I’m funny — and my console logs agree. 😄**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://twitter.com/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abi prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abi prospa" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://fb.com/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://instagram.com/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://www.behance.net/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="abi_prospa" height="30" width="40" /></a>
-<a href="https://discord.gg/abi_prospa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="abi_prospa" height="30" width="40" /></a>
+<h1 align="center">Hi, I'm ABi Prospa 👋</h1>
+<h3 align="center">Software Engineer · Full-Stack Developer · Mobile Developer</h3>
+<p align="center">Building reliable web and mobile products, from idea to production.</p>
+<p align="center">
+  <a href="https://prosper-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abiodun-prosper-aa1428261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/abi_prospa"><img src="https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://t.me/Abi_Prospa"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+## About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abiprospa&show_icons=true&locale=en&layout=compact" alt="abiprospa" /></p>
+I'm a software engineer focused on building practical, scalable and user-centered digital products. My work spans web applications, mobile development, backend services, API integrations and UI/UX design.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abiprospa&show_icons=true&locale=en" alt="abiprospa" /></p>
+I enjoy taking products from concept to deployment, solving real business problems and creating experiences that are intuitive and reliable. I also mentor aspiring developers and help them turn their ideas into working applications.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abiprospa&" alt="abiprospa" /></p>
+- Building full-stack web and cross-platform mobile applications.
+- Exploring AI-powered products, workflow automation and system architecture.
+- Interested in fintech, SaaS, marketplaces and developer tools.
+- Open to full-time software engineering roles, remote opportunities and meaningful collaborations.
+
+## Technical Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=js,ts,php,html,css&theme=dark)
+
+**Frontend Development**
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,angular,tailwind,sass,vite&theme=dark)
+
+**Backend Development**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel&theme=dark)
+
+**Mobile Development**
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-18181B?style=for-the-badge&logo=expo&logoColor=white)
+
+**Databases & Cloud Services**
+
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,appwrite&theme=dark)
+
+**Development, Deployment & Design**
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vercel,vscode,figma&theme=dark)
+
+## Selected Projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| Entrant | Newcomer support platform with community, mentorship, navigation and real-time communication. | React Native, Expo, Next.js, NestJS |
+| Yummeals | Food ordering and delivery platform with checkout, delivery coverage and order management. | Vue.js, Laravel |
+| LASU FeePay | School fees payment and digital receipt verification system. | Laravel, React, Paystack |
+| AutoConnect | Buyer-first automotive marketplace connecting buyers with dealers. | Vue.js, .NET |
+
+Explore more of my work on my [portfolio](https://prosper-portfolio.onrender.com/) and [GitHub repositories](https://github.com/abiprospa?tab=repositories).
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abiprospa&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=2563EB&amp;icon_color=2563EB" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abiprospa&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;title_color=2563EB" alt="Most used languages in public repositories" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abiprospa&amp;hide_border=true&amp;theme=transparent&amp;ring=2563EB&amp;fire=2563EB&amp;currStreakLabel=2563EB" alt="GitHub contribution streak" />
+</p>
+
+## Let's Connect
+
+I'm interested in building impactful products, collaborating with engineering teams and sharing what I learn along the way.
+
+[LinkedIn](https://www.linkedin.com/in/abiodun-prosper-aa1428261/) · [Portfolio](https://prosper-portfolio.onrender.com/) · [Telegram](https://t.me/Abi_Prospa) · [X](https://x.com/abi_prospa)
+
+---
+<p align="center"><i>Learn continuously. Build intentionally. Ship consistently.</i></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=abiprospa&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat" alt="Profile views" /></p>
